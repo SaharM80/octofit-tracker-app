@@ -4,7 +4,6 @@ Octofit Tracker is a modern fitness and activity tracking web application. It al
 
 ## Features
 
-- **User Authentication & Profiles:** Register, log in, and manage your fitness profile.
 - **Activity Logging:** Track workouts, runs, and other fitness activities.
 - **Team Creation & Management:** Create or join teams to compete with friends or colleagues.
 - **Leaderboard:** See how you and your team stack up against others.
